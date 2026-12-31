@@ -8,11 +8,11 @@
 
 ### 안녕하세요. GitHub에 방문해주셔서 감사합니다. 😊
   
-## 백엔드 개발자로 성장하고 있는 임종현입니다 👋
+### 백엔드 개발자로 성장하고 있는 임종현입니다 👋
 
 ### 일상에서 떠올린 아이디어를 직접 서비스로 만들어 갑니다.
 
-Java와 Spring Boot를 중심으로 백엔드를 개발하고 있습니다.
+Java와 Spring Boot를 중심으로 백엔드를 개발하고 있습니다. </br>
 현재는 소중한 사람들과 추억을 모으는 서비스 Memory Jar를 개발하고 운영하고 있습니다.
 
 <img src="https://img.shields.io/badge/Aspiring_Backend_Developer-27866D?style=flat-square" />
