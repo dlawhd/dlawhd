@@ -32,37 +32,13 @@ Java와 Spring Boot를 중심으로 백엔드를 개발하고 있습니다. </br
 
 ## 🛠 Tech Stack
 
-### Backend
-
-<img src="https://img.shields.io/badge/Java_17-27866D?style=flat-square&logo=openjdk&logoColor=white" /> <img src="https://img.shields.io/badge/Spring_Boot_3-27866D?style=flat-square&logo=springboot&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Security-27866D?style=flat-square&logo=springsecurity&logoColor=white" />
-<img src="https://img.shields.io/badge/Spring_Data_JPA-27866D?style=flat-square&logo=spring&logoColor=white" />
-<img src="https://img.shields.io/badge/Hibernate-27866D?style=flat-square&logo=hibernate&logoColor=white" />
-<img src="https://img.shields.io/badge/WebSocket_·_STOMP-27866D?style=flat-square" />
-
-### Database
-
-<img src="https://img.shields.io/badge/MariaDB-327F84?style=flat-square&logo=mariadb&logoColor=white" /> <img src="https://img.shields.io/badge/Flyway-327F84?style=flat-square&logo=flyway&logoColor=white" />
-
-### Frontend
-
-<img src="https://img.shields.io/badge/React_19-327F84?style=flat-square&logo=react&logoColor=white" /> <img src="https://img.shields.io/badge/JavaScript-327F84?style=flat-square&logo=javascript&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-327F84?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-327F84?style=flat-square&logo=tailwindcss&logoColor=white" />
-
-### Infrastructure & Cloud
-
-<img src="https://img.shields.io/badge/AWS_EC2-14594C?style=flat-square&logo=amazonec2&logoColor=white" /> <img src="https://img.shields.io/badge/AWS_S3-14594C?style=flat-square&logo=amazons3&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_SES-14594C?style=flat-square&logo=amazonwebservices&logoColor=white" />
-<img src="https://img.shields.io/badge/Docker-14594C?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub_Actions-14594C?style=flat-square&logo=githubactions&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudflare_Workers_AI-14594C?style=flat-square&logo=cloudflare&logoColor=white" />
-
-### Test & Performance
-
-<img src="https://img.shields.io/badge/JUnit_5-476A5A?style=flat-square&logo=junit5&logoColor=white" /> <img src="https://img.shields.io/badge/Mockito-476A5A?style=flat-square" />
-<img src="https://img.shields.io/badge/Testcontainers-476A5A?style=flat-square&logo=testcontainers&logoColor=white" />
-<img src="https://img.shields.io/badge/k6-476A5A?style=flat-square&logo=k6&logoColor=white" />
+| 분야 | 사용 기술 |
+| :--- | :--- |
+| **Backend** | <img alt="Java 17" src="https://img.shields.io/badge/Java_17-27866D?style=flat-square&logo=openjdk&logoColor=white" /> <img alt="Spring Boot 3" src="https://img.shields.io/badge/Spring_Boot_3-27866D?style=flat-square&logo=springboot&logoColor=white" /> <img alt="Spring Security" src="https://img.shields.io/badge/Spring_Security-27866D?style=flat-square&logo=springsecurity&logoColor=white" /> <img alt="Spring Data JPA" src="https://img.shields.io/badge/Spring_Data_JPA-27866D?style=flat-square&logo=spring&logoColor=white" /> <img alt="WebSocket · STOMP" src="https://img.shields.io/badge/WebSocket_·_STOMP-27866D?style=flat-square" /> |
+| **Database** | <img alt="MariaDB" src="https://img.shields.io/badge/MariaDB-327F84?style=flat-square&logo=mariadb&logoColor=white" /> <img alt="Hibernate" src="https://img.shields.io/badge/Hibernate-327F84?style=flat-square&logo=hibernate&logoColor=white" /> <img alt="Flyway" src="https://img.shields.io/badge/Flyway-327F84?style=flat-square&logo=flyway&logoColor=white" /> |
+| **Test & Performance** | <img alt="JUnit 5" src="https://img.shields.io/badge/JUnit_5-476A5A?style=flat-square&logo=junit5&logoColor=white" /> <img alt="Mockito" src="https://img.shields.io/badge/Mockito-476A5A?style=flat-square" /> <img alt="Testcontainers" src="https://img.shields.io/badge/Testcontainers-476A5A?style=flat-square&logo=testcontainers&logoColor=white" /> <img alt="k6" src="https://img.shields.io/badge/k6-476A5A?style=flat-square&logo=k6&logoColor=white" /> <img alt="Playwright" src="https://img.shields.io/badge/Playwright-476A5A?style=flat-square" /> |
+| **Infra & CI/CD** | <img alt="AWS EC2" src="https://img.shields.io/badge/AWS_EC2-14594C?style=flat-square&logo=amazonec2&logoColor=white" /> <img alt="AWS S3" src="https://img.shields.io/badge/AWS_S3-14594C?style=flat-square&logo=amazons3&logoColor=white" /> <img alt="AWS SES" src="https://img.shields.io/badge/AWS_SES-14594C?style=flat-square&logo=amazonwebservices&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-14594C?style=flat-square&logo=docker&logoColor=white" /> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-14594C?style=flat-square&logo=githubactions&logoColor=white" /> |
+| **Frontend** | <img alt="React 19" src="https://img.shields.io/badge/React_19-327F84?style=flat-square&logo=react&logoColor=white" /> <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-327F84?style=flat-square&logo=javascript&logoColor=white" /> <img alt="Vite" src="https://img.shields.io/badge/Vite-327F84?style=flat-square&logo=vite&logoColor=white" /> <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-327F84?style=flat-square&logo=tailwindcss&logoColor=white" /> |
 
 ---
 
